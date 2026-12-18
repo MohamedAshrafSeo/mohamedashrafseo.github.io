@@ -3308,7 +3308,7 @@ $('.contact-inner>.btn-p').href+='?subject=SEO%20project%20inquiry'
 let files;const names=['Google-Analytics.pdf','HubSpot-SEO.png','Semrush-SEO.pdf','Semrush-Technical-SEO-AI.pdf','Semrush-Keyword-Research.pdf']
 const d=document.createElement('dialog')
 d.id='proof20';d.setAttribute('aria-labelledby','title20')
-d.innerHTML='<div><h3 id="title20"></h3><button autofocus aria-label="Close certificate">×</button></div><img><div><span></span><a>Download original ↓</a></div>'
+d.innerHTML='<div><h3 id="title20"></h3><button autofocus aria-label="Close certificate">×</button></div><img><div><span></span><a href="Google-Analytics.pdf" download>Download original ↓</a></div>'
 document.body.append(d)
 d.querySelector('button').onclick=()=>d.close()
 d.onclick=e=>{if(e.target===d)d.close()}
